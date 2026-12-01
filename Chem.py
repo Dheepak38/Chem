@@ -312,7 +312,7 @@ if page == "ℹ️ About":
         border:1px solid #28617a;
         text-align:center;">
         <h2 style="color:#5eead4;">👨‍💻 Developed By</h2>
-        <h1 style="color:white;">Irfan Ahmed</h1>
+        <h1 style="color:white;">Deepak kumar J</h1>
         <p style="color:#d0e8f7;font-size:17px;">
             Developer of Chemistry Database
         </p>
